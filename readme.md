@@ -1,5 +1,7 @@
 # Meetic Full Manual QA Suite
 
+![Meetic Full Manual QA Suite](assets/meetic_full_manual_qa_suite.svg)
+
 Manual QA testing project focused on the **Meetic Web App registration flow**.
 
 The goal of this project is to demonstrate a **structured manual QA workflow** by performing systematic testing and producing clear, professional QA documentation usable by developers and product teams.
