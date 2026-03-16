@@ -2,7 +2,7 @@
 
 ![Meetic Full Manual QA Suite](assets/meetic_full_manual_qa_suite.svg)
 
-Manual QA testing project focused on the **Meetic Web App registration flow**.
+Independent manual QA testing suite focused on the **Meetic web application registration flow.**
 
 The goal of this project is to demonstrate a **structured manual QA workflow** by performing systematic testing and producing clear, professional QA documentation usable by developers and product teams.
 
@@ -80,4 +80,4 @@ This project demonstrates the ability to:
 - Identify and report **reproducible defects**
 - Maintain **traceability between tests and bugs**
 
-The workflow mirrors the type of **documentation and defect reporting commonly used in real QA engagements in professional testing.**
+The workflow mirrors **documentation and defect reporting practices commonly used in professional QA environments.**
