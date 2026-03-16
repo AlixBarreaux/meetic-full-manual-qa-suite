@@ -21,6 +21,17 @@ Areas covered:
 - Browser navigation behavior
 - UX / UI consistency
 
+## Test Environment
+
+Testing performed on:
+
+- Browser: Brave (Chromium-based)
+- Platform: Desktop
+- OS: Linux Mint 21.3
+- Screen Resolution: 1920×1080
+
+Detailed specs can be found in other documents.
+
 ## Testing Process
 
 The testing workflow followed a structured QA process:
@@ -70,6 +81,19 @@ Testing identified **5 reproducible issues**, including:
 - Partial form state persistence when navigating backwards ([BR_5](./bug-reports/br_5_-_navigation_field_persistence_partial.md))
 
 Detailed reproduction steps, environment information, and video evidence are available in the **[Bug Reports](./bug-reports/)** directory.
+
+## Defect Demonstration
+
+Demo of a reproducible defect discovered during testing (validation logic issue):
+
+<video controls width="700">
+    <source
+        src="./assets/br_1_-_underage_validation_persists_-_shortened.mp4"
+        type="video/mp4"
+    >
+</video>
+
+The defect occurs when a valid birthdate is entered but the system incorrectly displays an "underage" validation error.
 
 ## Purpose of the Project
 
